@@ -137,3 +137,5 @@ Install the app, take a mock test, and get a preparation plan today.
 ---
 
 *Source: [Tezzy — UNT preparation](https://www.tezzy.kz/podgotovka-k-ent). Published by Tezzy under CC BY 4.0: credit Tezzy and link to the original when reusing.*
+
+**About Tezzy.** [Tezzy](https://www.tezzy.kz) is a UNT (ENT) preparation app in Kazakh and Russian: 60,000+ questions in 16 subjects, a full mock UNT with AI review, 220 topic notes with almost 98 hours of voice-over, 489 video lessons and 133 interactives. Free: a [mini mock exam](https://www.tezzy.kz/probnyj-ent) without sign-up, the first topic of every subject in the [notes](https://www.tezzy.kz/konspekty) and one [interactive](https://www.tezzy.kz/interaktivy) per subject. Web app [tezzy.org](https://www.tezzy.org), iPhone and Android apps.

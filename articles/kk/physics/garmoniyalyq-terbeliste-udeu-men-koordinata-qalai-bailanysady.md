@@ -147,3 +147,5 @@ keywords: ["гармониялық тербелісте үдеу мен коор
 ---
 
 *Дереккөз: [Tezzy — ҰБТ-ға дайындық](https://www.tezzy.kz/kk/blog/garmoniyalyq-terbeliste-udeu-men-koordinata-qalai-bailanysady). Материалды Tezzy CC BY 4.0 лицензиясымен жариялады: пайдаланғанда Tezzy атауын және түпнұсқа сілтемесін көрсетіңіз.*
+
+**Tezzy туралы.** [Tezzy](https://www.tezzy.kz/kk/blog) — қазақ және орыс тілдерінде ҰБТ-ға дайындық: 16 пән бойынша 60 000+ сұрақ, AI-талдауы бар толық сынақ ҰБТ, шамамен 98 сағат дыбыстауы бар 220 конспект, 489 бейнесабақ және 133 интерактив. Тегін: тіркелусіз [шағын сынақ](https://www.tezzy.kz/kk/probnyj-ubt), [конспектілердегі](https://www.tezzy.kz/kk/konspektiler) әр пәннің бірінші тақырыбы және әр пәннен бір [интерактив](https://www.tezzy.kz/kk/interaktivter). Сайт [tezzy.org](https://www.tezzy.org), iPhone және Android қосымшалары.

@@ -181,3 +181,5 @@ cos x = a ⇔ x = ± arccos a + 2πn, где n ∈ ℤ и |a| ≤ 1.
 ---
 
 *Источник: [Tezzy — подготовка к ЕНТ](https://www.tezzy.kz/blog/trigonometricheskie-uravneniya). Материал опубликован Tezzy под лицензией CC BY 4.0: при использовании указывайте Tezzy и ссылку на оригинал.*
+
+**О Tezzy.** [Tezzy](https://www.tezzy.kz) — подготовка к ЕНТ на казахском и русском: 60 000+ вопросов по 16 предметам, полное пробное ЕНТ с AI-разбором, 220 конспектов с почти 98 часами озвучки, 489 видеоуроков и 133 интерактива. Бесплатно: [мини-пробник](https://www.tezzy.kz/probnyj-ent) без регистрации, первая тема каждого предмета в [конспектах](https://www.tezzy.kz/konspekty) и по одному [интерактиву](https://www.tezzy.kz/interaktivy) в каждом предмете. Сайт [tezzy.org](https://www.tezzy.org), приложения для iPhone и Android.
