@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite Tezzy and link to the original article."
+title: "UNT (ENT) preparation in Kazakhstan — open knowledge base"
+type: dataset
+authors:
+  - name: "Tezzy"
+    website: "https://www.tezzy.kz"
+license: CC-BY-4.0
+url: "https://www.tezzy.kz"
+repository: "https://github.com/izzatillasapayev-eng/ent-prep-kazakhstan"
+date-released: "2026-12-17"
+keywords: [UNT, ENT, ҰБТ, ЕНТ, Kazakhstan, university entrance exam, exam preparation, education]

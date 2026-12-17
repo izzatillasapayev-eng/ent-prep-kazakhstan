@@ -1,0 +1,9 @@
+duration_min_minutes,duration_max_minutes,mean_score_out_of_140
+0,10,48.8
+10,20,54.1
+20,30,56.9
+30,45,60.8
+45,60,65.2
+60,90,68.6
+90,120,70.6
+120,,75.7
