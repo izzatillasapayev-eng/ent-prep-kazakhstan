@@ -10,7 +10,7 @@ Free, structured study materials for the **Unified National Testing (UNT, ЕНТ
 - Every article has a short summary, worked examples, common test traps, self-check questions with answers and an FAQ.
 - **Research:** [12,720 full UNT mock exams](research/) — where students lose points, by subject and subject pair, with CSV data.
 - **Guides:** [how to prepare for the UNT](guides/) and a week-by-week study plan.
-- Machine-readable copies in [`data/`](data/) (JSONL, one file per language).
+- Machine-readable copies in [`data/`](data/) (JSONL, one file per language) and on [Hugging Face](https://huggingface.co/datasets/Iztezzy/ent-prep-kazakhstan).
 
 ## Browse
 
