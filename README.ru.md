@@ -6,7 +6,7 @@
 
 ## Что внутри
 
-- **824 статей** на русском и **824** на казахском (английский перевод — в работе): формат и правила ЕНТ, как учиться, история Казахстана, всемирная история, право, география, математика, физика, химия, биология, информатика, английский.
+- **824 статей** на русском, **824** на казахском и **824** на английском: формат и правила ЕНТ, как учиться, история Казахстана, всемирная история, право, география, математика, физика, химия, биология, информатика, английский.
 - В каждой статье — коротко о главном, примеры, ловушки на тесте, вопросы для самопроверки с ответами и FAQ.
 - **Исследование:** [12 720 полных пробных ЕНТ](research/) — где ученики теряют баллы, по предметам и парам, с данными в CSV.
 - **Гайды:** [как готовиться к ЕНТ](guides/) и план подготовки по неделям.
@@ -16,6 +16,7 @@
 
 - **Русский** — [articles/ru](articles/ru/README.md): [ЕНТ: формат и стратегия](articles/ru/README.md#ent) (62), [Как учиться](articles/ru/README.md#methods) (33), [История Казахстана](articles/ru/README.md#history-kz) (155), [Всемирная история](articles/ru/README.md#world-history) (158), [Основы права](articles/ru/README.md#law) (12), [География](articles/ru/README.md#geography) (51), [Математика](articles/ru/README.md#math) (100), [Физика](articles/ru/README.md#physics) (99), [Химия](articles/ru/README.md#chemistry) (77), [Биология](articles/ru/README.md#biology) (48), [Информатика](articles/ru/README.md#informatics) (19), [Английский язык](articles/ru/README.md#english) (10)
 - **Қазақша** — [articles/kk](articles/kk/README.md): [ЕНТ: формат и стратегия](articles/kk/README.md#ent) (62), [Как учиться](articles/kk/README.md#methods) (33), [История Казахстана](articles/kk/README.md#history-kz) (155), [Всемирная история](articles/kk/README.md#world-history) (158), [Основы права](articles/kk/README.md#law) (12), [География](articles/kk/README.md#geography) (51), [Математика](articles/kk/README.md#math) (100), [Физика](articles/kk/README.md#physics) (99), [Химия](articles/kk/README.md#chemistry) (77), [Биология](articles/kk/README.md#biology) (48), [Информатика](articles/kk/README.md#informatics) (19), [Английский язык](articles/kk/README.md#english) (10)
+- **English** — [articles/en](articles/en/README.md): [ЕНТ: формат и стратегия](articles/en/README.md#ent) (62), [Как учиться](articles/en/README.md#methods) (33), [История Казахстана](articles/en/README.md#history-kz) (155), [Всемирная история](articles/en/README.md#world-history) (158), [Основы права](articles/en/README.md#law) (12), [География](articles/en/README.md#geography) (51), [Математика](articles/en/README.md#math) (100), [Физика](articles/en/README.md#physics) (99), [Химия](articles/en/README.md#chemistry) (77), [Биология](articles/en/README.md#biology) (48), [Информатика](articles/en/README.md#informatics) (19), [Английский язык](articles/en/README.md#english) (10)
 
 ## О Tezzy
 
@@ -60,4 +61,4 @@
 
 ---
 
-Снимок https://www.tezzy.kz/blog на 2026-12-17. Нашли ошибку — откройте issue.
+Снимок https://www.tezzy.kz/blog на 2026-12-18. Нашли ошибку — откройте issue.

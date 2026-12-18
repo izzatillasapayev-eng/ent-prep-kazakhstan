@@ -6,7 +6,7 @@
 
 ## Ішінде не бар
 
-- Қазақ тілінде **824 мақала**, орыс тілінде **824** (ағылшын аудармасы дайындалуда): ҰБТ форматы мен ережелері, қалай оқу керек, Қазақстан тарихы, дүниежүзі тарихы, құқық, география, математика, физика, химия, биология, информатика, ағылшын тілі.
+- Қазақ тілінде **824 мақала**, орыс тілінде **824**, ағылшын тілінде **824**: ҰБТ форматы мен ережелері, қалай оқу керек, Қазақстан тарихы, дүниежүзі тарихы, құқық, география, математика, физика, химия, биология, информатика, ағылшын тілі.
 - Әр мақалада — қысқаша түйін, мысалдар, тесттегі тұзақтар, жауабы бар өзін-өзі тексеру сұрақтары және FAQ.
 - **Зерттеу:** [12 720 толық сынақ ҰБТ](research/) — оқушылар балды қайда жоғалтады, пәндер мен жұптар бойынша, CSV деректерімен.
 - **Нұсқаулықтар:** [ҰБТ-ға қалай дайындалу керек](guides/) және апталық дайындық жоспары.
@@ -16,6 +16,7 @@
 
 - **Русский** — [articles/ru](articles/ru/README.md): [ҰБТ: формат және стратегия](articles/ru/README.md#ent) (62), [Қалай оқу керек](articles/ru/README.md#methods) (33), [Қазақстан тарихы](articles/ru/README.md#history-kz) (155), [Дүниежүзі тарихы](articles/ru/README.md#world-history) (158), [Құқық негіздері](articles/ru/README.md#law) (12), [География](articles/ru/README.md#geography) (51), [Математика](articles/ru/README.md#math) (100), [Физика](articles/ru/README.md#physics) (99), [Химия](articles/ru/README.md#chemistry) (77), [Биология](articles/ru/README.md#biology) (48), [Информатика](articles/ru/README.md#informatics) (19), [Ағылшын тілі](articles/ru/README.md#english) (10)
 - **Қазақша** — [articles/kk](articles/kk/README.md): [ҰБТ: формат және стратегия](articles/kk/README.md#ent) (62), [Қалай оқу керек](articles/kk/README.md#methods) (33), [Қазақстан тарихы](articles/kk/README.md#history-kz) (155), [Дүниежүзі тарихы](articles/kk/README.md#world-history) (158), [Құқық негіздері](articles/kk/README.md#law) (12), [География](articles/kk/README.md#geography) (51), [Математика](articles/kk/README.md#math) (100), [Физика](articles/kk/README.md#physics) (99), [Химия](articles/kk/README.md#chemistry) (77), [Биология](articles/kk/README.md#biology) (48), [Информатика](articles/kk/README.md#informatics) (19), [Ағылшын тілі](articles/kk/README.md#english) (10)
+- **English** — [articles/en](articles/en/README.md): [ҰБТ: формат және стратегия](articles/en/README.md#ent) (62), [Қалай оқу керек](articles/en/README.md#methods) (33), [Қазақстан тарихы](articles/en/README.md#history-kz) (155), [Дүниежүзі тарихы](articles/en/README.md#world-history) (158), [Құқық негіздері](articles/en/README.md#law) (12), [География](articles/en/README.md#geography) (51), [Математика](articles/en/README.md#math) (100), [Физика](articles/en/README.md#physics) (99), [Химия](articles/en/README.md#chemistry) (77), [Биология](articles/en/README.md#biology) (48), [Информатика](articles/en/README.md#informatics) (19), [Ағылшын тілі](articles/en/README.md#english) (10)
 
 ## Tezzy туралы
 
@@ -60,4 +61,4 @@
 
 ---
 
-https://www.tezzy.kz/kk/blog көшірмесі, 2026-12-17. Қате тапсаңыз — issue ашыңыз.
+https://www.tezzy.kz/kk/blog көшірмесі, 2026-12-18. Қате тапсаңыз — issue ашыңыз.

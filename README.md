@@ -6,7 +6,7 @@ Free, structured study materials for the **Unified National Testing (UNT, ЕНТ
 
 ## What's inside
 
-- **824 articles** in Russian and **824** in Kazakh (English translation in progress) — UNT format and rules, study methods, History of Kazakhstan, world history, law, geography, mathematics, physics, chemistry, biology, computer science and English.
+- **824 articles** in Russian, **824** in Kazakh and **824** in English — UNT format and rules, study methods, History of Kazakhstan, world history, law, geography, mathematics, physics, chemistry, biology, computer science and English.
 - Every article has a short summary, worked examples, common test traps, self-check questions with answers and an FAQ.
 - **Research:** [12,720 full UNT mock exams](research/) — where students lose points, by subject and subject pair, with CSV data.
 - **Guides:** [how to prepare for the UNT](guides/) and a week-by-week study plan.
@@ -16,6 +16,7 @@ Free, structured study materials for the **Unified National Testing (UNT, ЕНТ
 
 - **Русский** — [articles/ru](articles/ru/README.md): [UNT: format and strategy](articles/ru/README.md#ent) (62), [How to study](articles/ru/README.md#methods) (33), [History of Kazakhstan](articles/ru/README.md#history-kz) (155), [World history](articles/ru/README.md#world-history) (158), [Fundamentals of law](articles/ru/README.md#law) (12), [Geography](articles/ru/README.md#geography) (51), [Mathematics](articles/ru/README.md#math) (100), [Physics](articles/ru/README.md#physics) (99), [Chemistry](articles/ru/README.md#chemistry) (77), [Biology](articles/ru/README.md#biology) (48), [Computer science](articles/ru/README.md#informatics) (19), [English](articles/ru/README.md#english) (10)
 - **Қазақша** — [articles/kk](articles/kk/README.md): [UNT: format and strategy](articles/kk/README.md#ent) (62), [How to study](articles/kk/README.md#methods) (33), [History of Kazakhstan](articles/kk/README.md#history-kz) (155), [World history](articles/kk/README.md#world-history) (158), [Fundamentals of law](articles/kk/README.md#law) (12), [Geography](articles/kk/README.md#geography) (51), [Mathematics](articles/kk/README.md#math) (100), [Physics](articles/kk/README.md#physics) (99), [Chemistry](articles/kk/README.md#chemistry) (77), [Biology](articles/kk/README.md#biology) (48), [Computer science](articles/kk/README.md#informatics) (19), [English](articles/kk/README.md#english) (10)
+- **English** — [articles/en](articles/en/README.md): [UNT: format and strategy](articles/en/README.md#ent) (62), [How to study](articles/en/README.md#methods) (33), [History of Kazakhstan](articles/en/README.md#history-kz) (155), [World history](articles/en/README.md#world-history) (158), [Fundamentals of law](articles/en/README.md#law) (12), [Geography](articles/en/README.md#geography) (51), [Mathematics](articles/en/README.md#math) (100), [Physics](articles/en/README.md#physics) (99), [Chemistry](articles/en/README.md#chemistry) (77), [Biology](articles/en/README.md#biology) (48), [Computer science](articles/en/README.md#informatics) (19), [English](articles/en/README.md#english) (10)
 
 ## About Tezzy
 
@@ -60,4 +61,4 @@ Text: [CC BY 4.0](LICENSE). You may copy, translate and reuse it, including comm
 
 ---
 
-Snapshot of https://www.tezzy.kz/blog as of 2026-12-17. Corrections: open an issue.
+Snapshot of https://www.tezzy.kz/blog as of 2026-12-18. Corrections: open an issue.
